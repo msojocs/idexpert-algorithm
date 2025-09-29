@@ -1,5 +1,7 @@
 # IdExpert软件 OTP生成算法
 
+分析文章：https://www.jysafe.cn/4906.air
+
 ## 应用信息
 
 官网：https://www.changingtec.com/idexpert.html
